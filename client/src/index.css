@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal font-body;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display uppercase tracking-wide;
+  }
+}
+
+@layer components {
+  .ticket-card {
+    @apply relative bg-white border-2 border-charcoal rounded-md shadow-[4px_4px_0_0_rgba(43,38,33,1)];
+  }
+
+  .dashed-divider {
+    @apply border-t-2 border-dashed border-charcoal/40;
+  }
+
+  .stamp-badge {
+    @apply inline-block rotate-[-3deg] border-2 border-rust text-rust font-display uppercase tracking-widest px-3 py-1 rounded-sm;
+  }
+}

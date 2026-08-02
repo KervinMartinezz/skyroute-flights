@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+
+server/skyroute.db
+server/skyroute.db-journal
+server/skyroute.db-wal
+server/skyroute.db-shm
+server/.env
+
+client/.env
